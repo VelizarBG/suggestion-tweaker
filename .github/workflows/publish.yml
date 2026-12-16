@@ -18,7 +18,7 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: 21
+          java-version: 25
           cache: 'gradle'
       - name: make gradle wrapper executable
         run: chmod +x ./gradlew
@@ -27,7 +27,7 @@ jobs:
       - name: upload jar to release
         uses: AButler/upload-release-assets@v3.0
         with:
-          files: 'fabric/build/libs/*-fabric.jar;neoforge/build/libs/*-neoforge.jar'
+          files: 'build/libs/!(*-sources).jar'
           repo-token: ${{ secrets.GITHUB_TOKEN }}
       - name: publish jars
         env:
