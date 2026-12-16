@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "suggestion-tweaker-test",
+  "version": "1.0.0",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "velizarbg.suggestion_tweaker.test.SuggestionsClientTest"
+    ]
+  }
+}
